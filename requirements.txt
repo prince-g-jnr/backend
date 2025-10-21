@@ -1,0 +1,8 @@
+pandas
+fastapi
+pydantic
+uvicorn
+dotenv
+pymysql
+SQLAlchemy
+bcrypt
